@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Пабг метро шоп</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+  body {
+    margin:0;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background: linear-gradient(135deg, #0b0b0b, #1a1a1a);
+    font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+    overflow: hidden;
+  }
+
+  /* Динамический фон (точки) */
+  .bg-dot {
+    position: absolute;
+    width:10px;
+    height:10px;
+    background: rgba(47,128,255,0.5);
+    border-radius:50%;
+    animation: moveDots 8s linear infinite;
+  }
+
+  @keyframes moveDots {
+    0% {transform: translateY(0) translateX(0);}
+    50% {transform: translateY(-600px) translateX(300px);}
+    100% {transform: translateY(0) translateX(0);}
+  }
+
+  .phone {
+    width: 360px;
+    padding: 40px 25px;
+    border-radius: 50px;
+    background: #111;
+    box-shadow: 0 0 60px rgba(0,0,0,0.8);
+    text-align:center;
+    position: relative;
+    z-index: 1;
+    overflow: hidden;
+  }
+
+  /* Аватарка */
+  .avatar-img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin: 0 auto 20px;
+    display: block;
+    border: 3px solid #2f80ff;
+    box-shadow: 0 0 25px rgba(47,128,255,0.8);
+    animation: pulse 2s infinite;
+  }
+
+  @keyframes pulse {
+    0% { box-shadow: 0 0 20px rgba(47,128,255,0.6); }
+    50% { box-shadow: 0 0 35px rgba(47,128,255,1); }
+    100% { box-shadow: 0 0 20px rgba(47,128,255,0.6); }
+  }
+
+  h1 {
+    margin: 0 0 5px;
+    font-size:24px;
+    color:white;
+  }
+
+  p {
+    font-size:14px;
+    color:#aaa;
+    margin-bottom:30px;
+  }
+
+  .btn {
+    display:block;
+    padding:18px;
+    border-radius:20px;
+    background: linear-gradient(90deg, #2f80ff, #56ccf2);
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+    font-size:18px;
+    transition: 0.3s;
+    box-shadow: 0 0 20px rgba(47,128,255,0.6);
+    position: relative;
+    overflow: hidden;
+    margin-bottom:15px;
+  }
+
+  .btn:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 40px rgba(47,128,255,1);
+  }
+
+  .btn::after {
+    content:"";
+    position:absolute;
+    top:0; left:-75%;
+    width:50%;
+    height:100%;
+    background: rgba(255,255,255,0.2);
+    transform: skewX(-20deg);
+    transition: all 0.5s;
+  }
+
+  .btn:hover::after {
+    left:125%;
+    transition: all 0.5s;
+  }
+
+</style>
+</head>
+
+<body>
+  <!-- Динамические точки на фоне -->
+  <div class="bg-dot" style="top:50px; left:20px;"></div>
+  <div class="bg-dot" style="top:200px; left:100px;"></div>
+  <div class="bg-dot" style="top:400px; left:250px;"></div>
+  <div class="bg-dot" style="top:100px; left:300px;"></div>
+  <div class="bg-dot" style="top:350px; left:50px;"></div>
+
+  <div class="phone">
+    <!-- Вставь свою фотку -->
+    <img class="avatar-img" src="myphoto.jpg">
+
+    <h1>Vortex METRO SHOP
+        Vortex Tik Tok</h1>
+    <hr style="border:1px solid #2f80ff; margin:15px 0;">
+    <p>TIK TOK И МЕТРО ШОП</p>
+     
+     <p><p class="my-text">
+  ❤️❤️❤️🧥БРОНЬ🧥❤️❤️❤️
+
+🪖🧥6 сет =10грн
+🪖🧥6 сет "Кобра" =15грн
+🪖🧥6 сет "Стальной фронт" =19грн
+🎒6 рюкзак =7грн
+
+                🔫ОРУЖИЯ🔫
+🔫Mk14 вышка + фулл обвесы  =19грн
+🔫Mk14 улучшенная + фулл обвесы=15грн
+🔫Мк14 кобра=14грн
+🔫Mk14 сталь=12грн
+
+🔫AMR Сталь =24грн
+🔫Кобра =25грн
+🔫Вышка =20грн
+
+🔫АWM вышка =30 грн
+🔫Сталь =24грн
+🔫Кобра =28грн
+
+               💉ОБВЕСЫ
+☢️освинцованная ткань=1грн
+🛡🧳обвес на бронь=3 грн
+🧿теплак =3 грн
+✉️черное письмо=4 грн
+❗️Телеграмм для покупки лута 👉  @vortesd
+Наличие всех вечей уточняйте !
+ 
+
+🥇ФАРМ баланса
+💰10млн -150грн (скидка до лета)
+💰20млн -300 (скидка до лета)
+💰30млн -690грн
+💰40млн -850грн
+💰50млн -1000грн
+
+💗телеграмм для покупки 
+@Vortesd<br>
+  ТОП ЦЕНИ<br>
+</p>
+    <!-- Только Telegram и TikTok -->
+    <a class="btn" href="https://t.me/+vHN71A_X87oyYTMy" target="_blank">🚀 Telegram</a>
+    <a class="btn" href="https://www.tiktok.com/@vortesd?is_from_webapp=1&sender_device=pc" target="_blank">🎵 TikTok</a>
+
+  </div>
+</body>
+</html>
